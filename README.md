@@ -12,10 +12,10 @@
 
 ### 🚀 About Me
 
-- 🤖 **Co-Founder @ Corolario AI:** Providing tailored GenAI consultancy services and hands-on workshops based on client needs[cite: 1].
-- 🛠️ **Production AI Engineering:** Experience deploying multi-agent systems (LangGraph), text-to-SQL dashboards, and fine-tuned LLMs using AWS, Azure, and GCP cloud infrastructure[cite: 1].
-- 🎓 **AWS Certified Solutions Architect – Associate**[cite: 1] | Master's in Big Data & Business Analytics Valedictorian at EOI[cite: 1].
-- 🤾 **Former Professional Handball Player** turned AI Developer & Speaker[cite: 1].
+- 🤖 **Co-Founder @ Corolario AI:** Providing tailored GenAI consultancy services and hands-on workshops based on client needs.
+- 🛠️ **Production AI Engineering:** Experience deploying multi-agent systems (LangGraph), text-to-SQL dashboards, and fine-tuned LLMs using AWS, Azure, and GCP cloud infrastructure.
+- 🎓 **AWS Certified Solutions Architect – Associate** | Master's in Big Data & Business Analytics Valedictorian at EOI.
+- 🤾 **Former Professional Handball Player** turned AI Developer & Speaker.
 
 ---
 
@@ -32,22 +32,16 @@ Currently building, experimenting with, and documenting patterns in:
 
 ### 🛠️ Tech Stack & Skills
 
-- **Core & AI Frameworks:** Python, LangChain, LangGraph, Airflow[cite: 1]
-- **Cloud & IaC:** AWS, GCP, Azure, Terraform[cite: 1]
-- **Data & Databases:** PPostgreSQL, BigQuery, DynamoDB, Cosmos DB, AWS Bedrock Knowledge Bases / OpenSearch, Azure Search, AWS S3, Azure Blob Storage, Rerankers, Vector Stores[cite: 1]
-- **Observability & MLOps:** Arize, RAGAS, DeepEval, Hugging Face, Docker, Git[cite: 1]
+- **Core & AI Frameworks:** Python, LangChain, LangGraph, Airflow
+- **Cloud & IaC:** AWS, GCP, Azure, Terraform
+- **Data & Databases:** PPostgreSQL, BigQuery, DynamoDB, Cosmos DB, AWS Bedrock Knowledge Bases / OpenSearch, Azure Search, AWS S3, Azure Blob Storage, Rerankers, Vector Stores
+- **Observability & MLOps:** Arize, RAGAS, DeepEval, Hugging Face, Docker, Git
 
 ---
 
 ### 📫 Connect & Reach Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/marcos-gonzález-sanz)
-[![Website](https://img.shields.io/badge/Corolario_AI-000000?style=flat-square&logo=globe&logoColor=white)](https://corolarioai.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/marcos-gonz%C3%A1lez-sanz)
+[![Personal Website](https://img.shields.io/badge/Personal_Website-000000?style=flat-square&logo=firefox&logoColor=white)](https://killosmind.com/)
+[![Corolario AI](https://img.shields.io/badge/Corolario_AI-0A84FF?style=flat-square&logo=globe&logoColor=white)](https://corolarioai.com)
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:mgonzalezsanz98@gmail.com)
-
----
-
-### 📊 GitHub Activity
-
-![Marcos's GitHub Stats](https://github-readme-stats.vercel.app/api?username=mgonzalezsanz&show_icons=true&theme=radial)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mgonzalezsanz&layout=compact&theme=radial)
